@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+        </div>
+        <button id="themeBtn">Dark Mode</button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div>
+            <h1>Hello, I'm <span style="color:var(--primary)">Mustaqeem</span></h1>
+            <p>Frontend Developer • UI/UX Designer • JavaScript Expert</p>
+            <br>
+            <a href="#projects" style="padding:10px 20px;background:var(--primary);color:white;border-radius:8px;text-decoration:none;">View Projects</a>
+        </div>
+
+        <img src="WhatsApp Image 2025-11-14 at 6.43.28 PM.jpeg" />
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h1>Projects</h1>
+
+        <div class="filters">
+            <button onclick="filterProjects('all')">All</button>
+            <button onclick="filterProjects('web')">Web</button>
+            <button onclick="filterProjects('game')">Games</button>
+        </div>
+
+        <div class="projects">
+            <div class="card" data-type="web">
+                <h3>Portfolio Website</h3>
+                <p>Modern UI using HTML, CSS, JS.</p>
+            </div>
+            <div class="card" data-type="game">
+                <h3>Car Racing Game</h3>
+                <p>Pure JavaScript logic.</p>
+            </div>
+            <div class="card" data-type="web">
+                <h3>Expense Tracker</h3>
+                <p>LocalStorage + charts.</p>
+            </div>
+            <div class="card" data-type="game">
+                <h3>Memory Card Game</h3>
+                <p>Smooth animations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h1>Skills</h1>
+
+        <div class="skill-bar">
+            <h3>HTML</h3>
+            <div class="bar"><div class="progress" data-progress="95"></div></div>
+        </div>
+
+        <div class="skill-bar">
+            <h3>CSS</h3>
+            <div class="bar"><div class="progress" data-progress="90"></div></div>
+        </div>
+
+        <div class="skill-bar">
+            <h3>JavaScript</h3>
+            <div class="bar"><div class="progress" data-progress="85"></div></div>
+        </div>
+    </section>
+
+    <footer>© 2025 Your Portfolio | All rights reserved.</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
